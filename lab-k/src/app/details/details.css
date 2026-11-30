@@ -1,0 +1,39 @@
+.details-container {
+  max-width: 420px;
+}
+
+.person {
+  margin-top: 20px;
+  border: 1px solid #000000;
+  background-color: #ffffff;
+}
+
+.person h2 {
+  margin: 20px 24px 16px 24px;
+  font-size: 28px;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  row-gap: 8px;
+  margin: 0;
+  padding: 16px 24px;
+}
+
+dl.address {
+  background-color: #efefef;
+  margin-bottom: 16px;
+}
+
+dd {
+  margin: 0;
+}
+
+.alert {
+  margin-top: 20px;
+  padding: 12px 16px;
+  border: 1px solid #dc3545;
+  color: #dc3545;
+  background-color: #ffffff;
+}
